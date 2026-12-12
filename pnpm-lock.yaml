@@ -207,8 +207,8 @@ importers:
         specifier: ^2.14.1
         version: 2.14.1
       date-holidays:
-        specifier: ^3.40.1
-        version: 3.40.1
+        specifier: ^4.0.1
+        version: 4.0.1
       lucide-react:
         specifier: ^1.89.0
         version: 1.89.0(@types/react@19.3.3)(react@19.3.1)
@@ -1409,9 +1409,9 @@ packages:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
 
-  caldate@2.1.0:
-    resolution: {integrity: sha512-RtO0e0m5Qk36Qqd038V1qn6f8esmbmK16fYlGj9wlack3CD1VGzFJ7B4HacVOprbPkyCR+P3JHnlTYGoMpJUVQ==}
-    engines: {node: '>=12.0.0'}
+  caldate@3.0.0:
+    resolution: {integrity: sha512-qzVFStlZEohBEJ0NEgX79iRAk2vm25ZsbHM/KJLD35sXmEEG/O4HahJTD8/EJdwBcomT3bfsJ7RLLAPJsUiYNQ==}
+    engines: {node: '>=26.0.0'}
 
   caniuse-lite@1.0.30001830:
     resolution: {integrity: sha512-0TFl6VuW52V0JxUPXnqjNNxZ9I8bAH9to34KYZZBUWe/5yD+YBWda/mBXxlwnLLHm5LSoGyyo2KeuNheSJXywA==}
@@ -1442,13 +1442,13 @@ packages:
     resolution: {integrity: sha512-uy13sHOXDrw9ewFdBhHWdLOcDOE3Hk08Bn5DrVYGdcCPy524D86BaaDtKKlpW7IqfI5btOzsTYxnCq+eZQe+Gg==}
     engines: {node: '>=12.0.0'}
 
-  date-holidays-parser@3.7.0:
-    resolution: {integrity: sha512-41qmuFwuiOE7qwIQCbmF+/WyHc7+eeBWje/3yMiT8pGdSXs+RpXAfY1i6ZD+/6x4ZJPiorwd8V2B4jbjQL09iw==}
-    engines: {node: '>=12.0.0'}
+  date-holidays-parser@4.0.1:
+    resolution: {integrity: sha512-QPjNdz9ScrHVgeyfGEhYTRqy1QZ41+8yGjKM7zmrum0hO8THSSaXNCmSZig4+7FLaMpMHrBD6yfEvwZloJ69iA==}
+    engines: {node: '>=22.0.0'}
 
-  date-holidays@3.40.1:
-    resolution: {integrity: sha512-UJHLT4/LgTXdGpdiR41cV9o2m4Ebu8Phu9gFDJOw3Ob0vVWdRHDL+dsG+OJssgs76cFSJdHxn8FRkdf7OjJfXQ==}
-    engines: {node: '>=12.0.0'}
+  date-holidays@4.0.1:
+    resolution: {integrity: sha512-rGWeI7A6CdWvQIUIcTMlCCrbYdKs9ptsKmdoSJVsQa6tsX6MBYft4yajdLvLGfVb2vm79iuhFu2uqjC0cC5NGQ==}
+    engines: {node: '>=26.0.0'}
     hasBin: true
 
   deepmerge@4.3.1:
@@ -1702,10 +1702,6 @@ packages:
   postcss@8.5.34:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
-
-  prepin@1.0.3:
-    resolution: {integrity: sha512-0XL2hreherEEvUy0fiaGEfN/ioXFV+JpImqIzQjxk6iBg4jQ2ARKqvC4+BmRD8w/pnpD+lbxvh0Ub+z7yBEjvA==}
-    hasBin: true
 
   queue-microtask@1.2.3:
     resolution: {integrity: sha512-NuaNSa6flKT5JaSYQzJok04JzTL1CA6aGhv5rfLW3PgqA+M2ChpZQnAC8h8i4ZFkBS8X5RqkDBHA7r4hej3K9A==}
@@ -2606,7 +2602,7 @@ snapshots:
     dependencies:
       fill-range: 7.1.1
 
-  caldate@2.1.0:
+  caldate@3.0.0:
     dependencies:
       moment-timezone: 0.6.6
 
@@ -2628,11 +2624,11 @@ snapshots:
 
   date-easter@1.1.0: {}
 
-  date-holidays-parser@3.7.0:
+  date-holidays-parser@4.0.1:
     dependencies:
       '@hnw/date-tibetan': 1.0.2
       astronomia: 4.3.1
-      caldate: 2.1.0
+      caldate: 3.0.0
       date-bengali-revised: 2.1.0
       date-chinese: 2.2.2
       date-easter: 1.1.0
@@ -2640,12 +2636,12 @@ snapshots:
       jalaali-js: 2.0.1
       moment-timezone: 0.6.6
 
-  date-holidays@3.40.1:
+  date-holidays@4.0.1:
     dependencies:
-      date-holidays-parser: 3.7.0
+      caldate: 3.0.0
+      date-holidays-parser: 4.0.1
       js-yaml: 5.5.0
       lodash: 4.18.1
-      prepin: 1.0.3
 
   deepmerge@4.3.1: {}
 
@@ -2867,8 +2863,6 @@ snapshots:
       nanoid: 3.3.20
       picocolors: 1.1.1
       source-map-js: 1.3.0
-
-  prepin@1.0.3: {}
 
   queue-microtask@1.2.3: {}
 
